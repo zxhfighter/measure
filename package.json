@@ -43,7 +43,6 @@
   "devDependencies": {
     "@angular/compiler-cli": "^8.0.0",
     "@angular/platform-browser-dynamic": "^8.0.0",
-    "@angular/platform-server": "^8.0.0",
     "@angular/router": "^8.0.0",
     "@angularclass/hmr-loader": "^3.0.4",
     "@ngtools/webpack": "^8.0.0",
