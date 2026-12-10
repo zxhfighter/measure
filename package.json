@@ -145,5 +145,10 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/zxhfighter/measure.git"
+  },
+  "overrides": {
+    "tar": "^8.1.7",
+    "chokidar": "^3.6.0",
+    "fsevents": "^2.3.3"
   }
 }
